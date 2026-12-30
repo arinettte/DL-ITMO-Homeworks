@@ -1,0 +1,31 @@
+{
+  "device": "cpu",
+  "cpu_threads": 1,
+  "quantized_engine": "x86",
+  "fast_mode": false,
+  "split": "test",
+  "batch_shape": [
+    32,
+    128
+  ],
+  "warmup_runs": 3,
+  "timed_runs": 20,
+  "speedup": 1.070224058099742,
+  "delta_f1": -0.0001333708301588521,
+  "results": {
+    "fp32": {
+      "f1_micro": 0.8925014514760395,
+      "f1_macro": 0.6806329060478247,
+      "precision": 0.884639220894201,
+      "recall": 0.9005046863734679,
+      "forward_batch_ms": 278.15121060000365
+    },
+    "int8": {
+      "f1_micro": 0.8923680806458807,
+      "f1_macro": 0.6748676786335988,
+      "precision": 0.8834231210809856,
+      "recall": 0.9014960346070656,
+      "forward_batch_ms": 259.899979350007
+    }
+  }
+}

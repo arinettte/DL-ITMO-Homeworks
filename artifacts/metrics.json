@@ -1,0 +1,169 @@
+{
+  "track": "nlp",
+  "model": "cointegrated/rubert-tiny2",
+  "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "dataset": "Babelscape/multinerd",
+  "classes": [
+    "ANIM",
+    "BIO",
+    "CEL",
+    "DIS",
+    "EVE",
+    "FOOD",
+    "INST",
+    "LOC",
+    "MEDIA",
+    "MYTH",
+    "ORG",
+    "PER",
+    "PLANT",
+    "TIME",
+    "VEHI"
+  ],
+  "n_train": 66240,
+  "n_val": 8280,
+  "n_test": 8338,
+  "params_total": 29105815,
+  "baseline": {
+    "majority": {
+      "f1_micro": 0.5267686424474188,
+      "f1_macro": 0.4457257822382328,
+      "precision": 0.5290677374301676,
+      "recall": 0.5244894427137418
+    },
+    "random_head": {
+      "f1_micro": 0.0061105352174150255,
+      "f1_macro": 0.0037362902726689024,
+      "precision": 0.0033576879919826634,
+      "recall": 0.033921772239529246
+    }
+  },
+  "final": {
+    "f1_micro": 0.8925413130861992,
+    "f1_macro": 0.6806600229489614,
+    "precision": 0.8847175491411369,
+    "recall": 0.9005046863734679,
+    "token_f1": 0.9215148905071385,
+    "per_type": {
+      "ANIM": {
+        "precision": 0.6138743455497382,
+        "recall": 0.6587078651685393,
+        "f1-score": 0.6355013550135501,
+        "support": 712
+      },
+      "BIO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2
+      },
+      "CEL": {
+        "precision": 0.6981132075471698,
+        "recall": 0.7474747474747475,
+        "f1-score": 0.7219512195121951,
+        "support": 99
+      },
+      "DIS": {
+        "precision": 0.594017094017094,
+        "recall": 0.6150442477876106,
+        "f1-score": 0.6043478260869565,
+        "support": 226
+      },
+      "EVE": {
+        "precision": 0.8429003021148036,
+        "recall": 0.8913738019169329,
+        "f1-score": 0.8664596273291926,
+        "support": 626
+      },
+      "FOOD": {
+        "precision": 0.49375,
+        "recall": 0.5337837837837838,
+        "f1-score": 0.5129870129870131,
+        "support": 148
+      },
+      "INST": {
+        "precision": 0.7884615384615384,
+        "recall": 0.7321428571428571,
+        "f1-score": 0.7592592592592592,
+        "support": 56
+      },
+      "LOC": {
+        "precision": 0.9602630857769252,
+        "recall": 0.9676884838442419,
+        "f1-score": 0.9639614855570838,
+        "support": 3621
+      },
+      "MEDIA": {
+        "precision": 0.8796116504854369,
+        "recall": 0.8745173745173745,
+        "f1-score": 0.8770571151984511,
+        "support": 518
+      },
+      "MYTH": {
+        "precision": 0.6578947368421053,
+        "recall": 0.5952380952380952,
+        "f1-score": 0.625,
+        "support": 42
+      },
+      "ORG": {
+        "precision": 0.8500459981600736,
+        "recall": 0.8850574712643678,
+        "f1-score": 0.8671984983575787,
+        "support": 1044
+      },
+      "PER": {
+        "precision": 0.9649525998276357,
+        "recall": 0.9841781423967184,
+        "f1-score": 0.9744705541050187,
+        "support": 3413
+      },
+      "PLANT": {
+        "precision": 0.6852941176470588,
+        "recall": 0.660056657223796,
+        "f1-score": 0.6724386724386724,
+        "support": 353
+      },
+      "TIME": {
+        "precision": 0.6702127659574468,
+        "recall": 0.5650224215246636,
+        "f1-score": 0.6131386861313868,
+        "support": 223
+      },
+      "VEHI": {
+        "precision": 0.4444444444444444,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.5161290322580646,
+        "support": 13
+      }
+    }
+  },
+  "ablation": {
+    "setting": "freeze",
+    "full": {
+      "f1_micro": 0.8961088994477976,
+      "f1_macro": 0.7013916351418394,
+      "precision": 0.8866581956797966,
+      "recall": 0.9057632398753894,
+      "seconds": 280.98166479099996,
+      "trainable_params": 29105815
+    },
+    "freeze": {
+      "f1_micro": 0.6351993832184007,
+      "f1_macro": 0.2841572332279438,
+      "precision": 0.6288694767195319,
+      "recall": 0.6416580131533403,
+      "seconds": 123.28571110100006,
+      "trainable_params": 9703
+    }
+  },
+  "errors": {
+    "correct": 10467,
+    "boundary": 310,
+    "type": 265,
+    "missed": 514,
+    "spurious": 674
+  },
+  "device": "Tesla T4",
+  "train_time_sec": 280.98166479099996,
+  "fast_mode": false
+}
